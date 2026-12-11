@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 
-const API = "https://expense-server-iota.vercel.app/";
+const API = "https://expense-server-iota.vercel.app";
 
 const INITIAL_DATA = {
   title: "",
